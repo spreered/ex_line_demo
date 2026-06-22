@@ -11,6 +11,13 @@ A demo Phoenix app that wires up the LINE SDK
 - Credentials can live in `config/dev.secret.exs` (gitignored), or be provided via the
   `LINE_CHANNEL_ACCESS_TOKEN` / `LINE_CHANNEL_SECRET` environment variables.
 
+## Screenshot
+
+Sending `help` replies with a tappable Flex command menu — tap a button to try each
+message type:
+
+<img src="demo_screenshot.png" alt="ExLineDemo command menu screenshot" width="360">
+
 ## How it is wired
 
 | Part | Location | Notes |

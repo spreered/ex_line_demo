@@ -10,6 +10,12 @@
 - 憑證可放在 `config/dev.secret.exs`(已 gitignore),或用環境變數
   `LINE_CHANNEL_ACCESS_TOKEN`、`LINE_CHANNEL_SECRET`。
 
+## 畫面
+
+傳 `help` 會回一個可點按的 Flex 指令選單,點按鈕即可逐一測試各種訊息型別:
+
+<img src="demo_screenshot.png" alt="ExLineDemo 指令選單截圖" width="360">
+
 ## 架構接線
 
 | 部分 | 位置 | 說明 |
